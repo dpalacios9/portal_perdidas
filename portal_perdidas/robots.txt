@@ -1,0 +1,15 @@
+User-agent: *
+# Bloquear el acceso a la carpeta de administración y archivos sensibles
+Disallow: /login.php
+Disallow: /admin.php
+Disallow: /cambiar_clave_pro.php
+Disallow: /cambiar_estado.php
+Disallow: /guardar.php
+Disallow: /config.php
+
+# Bloquear la carpeta de documentos para que los archivos no salgan en Google Imágenes
+Disallow: /documentos/
+
+# Permitir que el portal principal sea visible
+Allow: /index.php
+Allow: /estilos.css

@@ -1,0 +1,45 @@
+1. El Link de ejecución local
+Si seguiste los pasos anteriores y guardaste la carpeta en htdocs (XAMPP) o www (WAMP), los links para entrar desde tu navegador son:
+
+Para ver el Portal Público (Clientes):
+http://localhost/portal_perdidas/index.php
+
+Para entrar al Panel de Control (Admin):
+http://localhost/portal_perdidas/admin.php
+
+
+
+http://localhost/phpmyadmin/index.php?route=/sql&pos=0&db=portal_division_perdidas&table=usuarios_admin
+
+
+
+
+2. Cómo ejecutarlo paso a paso (Checklist Final)
+Para que esos links carguen el contenido, asegúrate de haber hecho lo siguiente:
+
+Encender el Servidor: Abre el Panel de Control de XAMPP o WAMP y dale clic a "Start" en los módulos de Apache y MySQL.
+
+Verificar la Carpeta: Asegúrate de que la ruta sea exactamente:
+
+C:\xampp\htdocs\portal_perdidas\
+
+Verificar la Carpeta de Documentos: Dentro de portal_perdidas, debe existir la carpeta vacía llamada documentos.
+
+Cargar la Base de Datos:
+
+Entra a http://localhost/phpmyadmin/.
+
+Crea una base de datos llamada portal_division_perdidas.
+
+Pega y ejecuta el código SQL que te pasé anteriormente.
+
+3. Prueba de Fuego (Test)
+Una vez abras el link de Admin, intenta lo siguiente para confirmar que todo quedó bien:
+
+Sube un archivo: Completa el formulario, selecciona un PDF o Excel y dale a "Guardar".
+
+Verifica el Reloj: Mira si en la esquina superior aparece la fecha y hora actual (ej. lunes, 9 de marzo de 2026).
+
+Prueba la descarga: Ve al link de Clientes (index.php), descarga el archivo y vuelve al Admin para ver si tu dirección IP quedó registrada en la tabla de Auditoría.
+
+¿Te gustaría que te ayude a configurar el acceso desde otros computadores de la oficina usando tu dirección IP local (por ejemplo 192.168.1.x)?
